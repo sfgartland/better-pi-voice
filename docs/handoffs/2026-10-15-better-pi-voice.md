@@ -1,3 +1,12 @@
+---
+kind: handoff
+status: done
+created: 2026-10-15
+verified: 
+by: migrated
+migrated-from: docs/handoff-2026-10-15-better-pi-voice.md
+---
+
 # Handoff — `better-pi-voice` (streaming voice input for pi)
 
 > **Update (later session):** the project has been extracted out of the
@@ -9,9 +18,9 @@
 
 **Date:** 2026-10-15 · **Written by:** the session that built it
 **Package:** `packages/add/pi-add-better-pi-voice` in `~/programing_linux/pi-extensions`
-**Read first:** [`docs/superpowers/specs/2026-10-15-pi-voice-input-design.md`](superpowers/specs/2026-10-15-pi-voice-input-design.md)
+**Read first:** [`docs/specs/2026-10-15-pi-voice-input-design.md`](superpowers/specs/2026-10-15-pi-voice-input-design.md)
 (the design, plus the reverse-engineering notes for Claude Code's voice input, which this
-is modelled on) and [`docs/reports/2026-10-15-voice-model-benchmarks.md`](reports/2026-10-15-voice-model-benchmarks.md)
+is modelled on) and [`docs/notes/2026-10-15-voice-model-benchmarks.md`](reports/2026-10-15-voice-model-benchmarks.md)
 (what every model actually measures on this machine).
 
 ---

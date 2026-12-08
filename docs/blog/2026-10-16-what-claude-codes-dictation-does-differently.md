@@ -164,5 +164,5 @@ extraction notes for the Claude Code behaviour are in the repo.
 - Repo: <https://github.com/sfgartland/better-pi-voice>
 - npm: <https://www.npmjs.com/package/@sfgartland/better-pi-voice>
 
-[design]: https://github.com/sfgartland/better-pi-voice/blob/main/docs/superpowers/specs/2026-10-15-pi-voice-input-design.md
-[benchmarks]: https://github.com/sfgartland/better-pi-voice/blob/main/docs/reports/2026-10-15-voice-model-benchmarks.md
+[design]: https://github.com/sfgartland/better-pi-voice/blob/main/docs/specs/2026-10-15-pi-voice-input-design.md
+[benchmarks]: https://github.com/sfgartland/better-pi-voice/blob/main/docs/notes/2026-10-15-voice-model-benchmarks.md

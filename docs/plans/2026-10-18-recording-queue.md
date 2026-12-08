@@ -1,3 +1,11 @@
+---
+kind: plan
+status: done
+created: 2026-10-18
+verified: 
+by: migrated
+---
+
 # better-pi-voice Non-destructive Recording Queue — Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
@@ -8,7 +16,7 @@
 
 **Tech Stack:** TypeScript 7 (`tsc --noEmit`), Bun test runner (`bun test`), Biome (`biome check .`), `@earendil-works/pi-tui` / `pi-coding-agent` extension API, optional `transcribe-cpp@0.4.0` (batch ASR + Silero VAD role).
 
-**Spec:** `/home/severingartland/programing_linux/marginalia-suite/marginalia/docs/backlog.md` section **E** (better-pi-voice: models, transcription logic, non-destructive recording queue). Supplements: `docs/future/2026-10-16-silero-vad-chunking.md`, `docs/reports/2026-10-15-voice-model-benchmarks.md`.
+**Spec:** `/home/severingartland/programing_linux/marginalia-suite/marginalia/docs/backlog.md` section **E** (better-pi-voice: models, transcription logic, non-destructive recording queue). Supplements: `docs/future/2026-10-16-silero-vad-chunking.md`, `docs/notes/2026-10-15-voice-model-benchmarks.md`.
 
 ## Decisions already made (do not relitigate)
 

@@ -42,7 +42,7 @@ it (`claude-code@2.1.295`) turned up three things worth stealing:
    final, and a circuit breaker so a broken microphone fails loudly.
 
 All three are reproduced in this extension. The design document with the full extraction notes is
-at `docs/superpowers/specs/2026-10-15-pi-voice-input-design.md`.
+at `docs/specs/2026-10-15-pi-voice-input-design.md`.
 
 ## What it actually buys you
 

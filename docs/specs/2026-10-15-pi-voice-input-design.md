@@ -1,3 +1,12 @@
+---
+kind: spec
+status: done
+created: 2026-10-15
+verified: 
+by: migrated
+migrated-from: docs/superpowers/specs/2026-10-15-pi-voice-input-design.md
+---
+
 # Pi voice input — Deepgram + local, Claude Code's pipeline
 
 **Status:** implemented — `packages/add/pi-add-better-pi-voice` · 2026-10-15

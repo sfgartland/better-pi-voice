@@ -1,0 +1,9 @@
+# Settings for the agentic-development-tools plugins (~/programing_linux/agentic-development-tools).
+
+[notes]
+# Agent notes (adt-notes; principle repo-architecture/14): specs, plans, notes and handoffs under `root`,
+# decisions in `decisions`, follow-ups in root/followups.md. `adt-notes sync` writes the block in `target`.
+root = "docs"
+decisions = "docs/decisions"
+stale_days = 14
+target = "CLAUDE.md"

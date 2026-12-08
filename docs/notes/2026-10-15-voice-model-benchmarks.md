@@ -1,3 +1,12 @@
+---
+kind: note
+status: done
+created: 2026-10-15
+verified: 
+by: migrated
+migrated-from: docs/reports/2026-10-15-voice-model-benchmarks.md
+---
+
 # Local voice model benchmarks
 
 **Date:** 2026-10-15

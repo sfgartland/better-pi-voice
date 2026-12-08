@@ -20,7 +20,7 @@ import {
 } from "./settings.ts";
 
 /**
- * Preference order from docs/reports/2026-10-15-voice-model-benchmarks.md:
+ * Preference order from docs/notes/2026-10-15-voice-model-benchmarks.md:
  * fastest and smallest first, and only models that survive a chunk boundary
  * (canary is ranked above the slower ones only because it is second-best on
  * speed among the models measured for the benchmark report).
